@@ -26,17 +26,16 @@
 <build>
     <plugins>
         <plugin>
-            <groupId>org.jtjg</groupId>
-            <artifactId>jtjg-codegen-maven</artifactId>
-            <version>1.0-SNAPSHOT</version>
-            <configuration>
-                <target>
-                    <packageName>org.example.yourproject.pojo</packageName>
-                    <directory>src/main/java</directory>
-                </target>
-                
+                <groupId>io.github.nuk3m1</groupId>
+                <artifactId>jtjg-codegen-maven-plugin</artifactId>
+                <configuration>
+                    <target>
+                        <packageName>org.example.yourproject.pojo</packageName>
+                        <directory>src/main/java</directory>
+                    </target>
                 </configuration>
-        </plugin>
+
+            </plugin>
     </plugins>
 </build>
 ```
